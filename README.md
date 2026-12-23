@@ -81,7 +81,8 @@ sitio-base/    piezas comunes de los sitios: lector del contenido y correo del f
 web/           el sitio mixi-site.com (HTML estático)
 docs/marca/    el isotipo y el logotipo
 herramientas/  empaquetar.py (arma los zip), validar.py (valida contenido contra el esquema),
-               probar-instalar.sh (prueba la instalación sin terminal)
+               probar-instalar.sh (prueba la instalación sin terminal),
+               publicar-version.sh (publica una versión en GitHub con sus zip)
 ```
 
 Probar una plantilla en su computadora:
