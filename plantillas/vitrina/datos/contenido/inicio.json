@@ -1,0 +1,30 @@
+{
+  "titulo": "Cosas lindas para tu casa, hechas a mano cerca de aquí",
+  "texto": "Elegimos cada pieza en los talleres de artesanos de Tarija y Chuquisaca. Mira el catálogo y pregúntanos por WhatsApp: te respondemos con fotos, medidas y el costo del envío.",
+  "imagen": {
+    "ruta": "medios/inicio/vidriera.webp",
+    "alt": "Estantes de la tienda con tazas, una jarra, canastos, mantas, un cojín y velas"
+  },
+  "boton": "Ver el catálogo",
+  "titulo_categorias": "¿Qué estás buscando?",
+  "titulo_destacados": "Lo más pedido",
+  "titulo_pasos": "Cómo hacer tu pedido",
+  "pasos": [
+    {
+      "titulo": "Elige",
+      "texto": "Mira el catálogo y anota lo que te gusta."
+    },
+    {
+      "titulo": "Consulta",
+      "texto": "Toca «Consultar por WhatsApp» en el producto: el mensaje ya lleva su nombre."
+    },
+    {
+      "titulo": "Paga",
+      "texto": "Por transferencia o código QR. Te confirmamos el pedido al momento."
+    },
+    {
+      "titulo": "Recibe",
+      "texto": "Retíralo en la tienda o te lo enviamos a cualquier ciudad del país."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "elementos": [
+    {
+      "id": "taza-pampa",
+      "publicado": true,
+      "nombre": "Taza Pampa",
+      "categoria": "ceramica",
+      "precio": "Bs 45",
+      "etiqueta": "Nuevo",
+      "agotado": false,
+      "destacado": true,
+      "frase": "Taza esmaltada de 300 ml, con el borde color barro.",
+      "descripcion": "Torneada a mano y esmaltada en verde azulado. El borde queda sin esmalte, con el color natural del barro.\n\nVa al microondas y al lavavajillas.",
+      "ficha": [
+        {
+          "dato": "Capacidad",
+          "valor": "300 ml"
+        },
+        {
+          "dato": "Alto",
+          "valor": "10 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Gres esmaltado"
+        },
+        {
+          "dato": "Colores",
+          "valor": "Verde azulado y mostaza"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/taza-pampa.webp",
+          "alt": "Taza verde azulada con el borde color barro"
+        },
+        {
+          "ruta": "medios/productos/taza-pampa-2.webp",
+          "alt": "Dos tazas Pampa, una verde y otra mostaza"
+        }
+      ]
+    },
+    {
+      "id": "jarra-guadalquivir",
+      "publicado": true,
+      "nombre": "Jarra Guadalquivir",
+      "categoria": "ceramica",
+      "precio": "Bs 120",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": true,
+      "frase": "Jarra de barro de litro y medio, para agua o chicha.",
+      "descripcion": "De barro cocido con dos líneas pintadas a mano. Mantiene el agua fresca.\n\nLavar a mano.",
+      "ficha": [
+        {
+          "dato": "Capacidad",
+          "valor": "1,5 litros"
+        },
+        {
+          "dato": "Alto",
+          "valor": "24 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Barro cocido"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/jarra.webp",
+          "alt": "Jarra de barro con asa y dos líneas pintadas"
+        }
+      ]
+    },
+    {
+      "id": "fuente-honda",
+      "publicado": true,
+      "nombre": "Fuente honda",
+      "categoria": "ceramica",
+      "precio": "Bs 150",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Fuente para servir ensaladas o pasta, para cuatro a seis personas.",
+      "descripcion": "Esmaltada por fuera en verde azulado y por dentro en crema, con lunares pintados a pincel.",
+      "ficha": [
+        {
+          "dato": "Diámetro",
+          "valor": "32 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Gres esmaltado"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/fuente.webp",
+          "alt": "Fuente honda verde azulada, crema por dentro"
+        }
+      ]
+    },
+    {
+      "id": "manta-tarija",
+      "publicado": true,
+      "nombre": "Manta de lana Tarija",
+      "categoria": "textiles",
+      "precio": "Bs 380",
+      "etiqueta": "Hecho a mano",
+      "agotado": false,
+      "destacado": true,
+      "frase": "Manta tejida en telar, en lana de oveja, de una plaza.",
+      "descripcion": "Tejida por una cooperativa de tejedoras de San Lorenzo, con rayas en mostaza, rosa y verde azulado. Cada manta lleva unas 20 horas de telar.",
+      "ficha": [
+        {
+          "dato": "Medidas",
+          "valor": "130 × 180 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Lana de oveja"
+        },
+        {
+          "dato": "Cuidado",
+          "valor": "Lavar a mano, en frío"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/manta.webp",
+          "alt": "Manta crema con rayas de colores y flecos"
+        },
+        {
+          "ruta": "medios/productos/manta-2.webp",
+          "alt": "Manta doblada sobre un sillón"
+        }
+      ]
+    },
+    {
+      "id": "cojin-rombo",
+      "publicado": true,
+      "nombre": "Cojín Rombo",
+      "categoria": "textiles",
+      "precio": "Bs 95",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Funda de cojín con un rombo tejido, con relleno.",
+      "descripcion": "Tela de algodón y lana de llama, con cierre escondido. Se puede pedir solo la funda.",
+      "ficha": [
+        {
+          "dato": "Medidas",
+          "valor": "45 × 45 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Algodón y lana de llama"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/cojin.webp",
+          "alt": "Cojín azul con un rombo mostaza y crema"
+        }
+      ]
+    },
+    {
+      "id": "camino-de-mesa",
+      "publicado": true,
+      "nombre": "Camino de mesa",
+      "categoria": "textiles",
+      "precio": "Bs 140",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Camino de mesa tejido, con guardas en zigzag.",
+      "descripcion": "Para mesas de seis a ocho personas.",
+      "ficha": [
+        {
+          "dato": "Medidas",
+          "valor": "35 × 180 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Algodón"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/camino-de-mesa.webp",
+          "alt": "Camino de mesa crema con guardas en zigzag sobre una mesa de madera"
+        }
+      ]
+    },
+    {
+      "id": "canasto-grande",
+      "publicado": true,
+      "nombre": "Canasto con asa",
+      "categoria": "cesteria",
+      "precio": "Bs 160",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Canasto grande de paja trenzada, para leña, ropa o mantas.",
+      "descripcion": "Trenzado en espiral, con el asa reforzada.",
+      "ficha": [
+        {
+          "dato": "Alto",
+          "valor": "40 cm"
+        },
+        {
+          "dato": "Diámetro",
+          "valor": "45 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Paja brava"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/canasto.webp",
+          "alt": "Canasto de paja trenzada con asa"
+        }
+      ]
+    },
+    {
+      "id": "panera",
+      "publicado": true,
+      "nombre": "Panera",
+      "categoria": "cesteria",
+      "precio": "Bs 60",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Panera ovalada de totora.",
+      "descripcion": "Liviana y firme. También sirve para frutas.",
+      "ficha": [
+        {
+          "dato": "Medidas",
+          "valor": "30 × 20 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Totora"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/panera.webp",
+          "alt": "Panera de totora con dos panes"
+        }
+      ]
+    },
+    {
+      "id": "individuales",
+      "publicado": true,
+      "nombre": "Individuales de paja, juego de 4",
+      "categoria": "cesteria",
+      "precio": "Bs 110",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Cuatro individuales ovalados, trenzados en espiral.",
+      "descripcion": "",
+      "ficha": [
+        {
+          "dato": "Medidas",
+          "valor": "40 × 28 cm cada uno"
+        },
+        {
+          "dato": "Material",
+          "valor": "Paja"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/individuales.webp",
+          "alt": "Cuatro individuales ovalados de paja"
+        }
+      ]
+    },
+    {
+      "id": "lampara-colgante",
+      "publicado": true,
+      "nombre": "Lámpara colgante de mimbre",
+      "categoria": "iluminacion",
+      "precio": "Bs 260",
+      "etiqueta": "",
+      "agotado": false,
+      "destacado": true,
+      "frase": "Pantalla de mimbre tejido, con su cable y portalámpara.",
+      "descripcion": "La pantalla deja pasar una luz cálida y dibuja la trama en el techo. Viene con 1,2 m de cable y portalámpara E27; el foco no está incluido.",
+      "ficha": [
+        {
+          "dato": "Diámetro",
+          "valor": "42 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Mimbre"
+        },
+        {
+          "dato": "Portalámpara",
+          "valor": "E27"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/lampara-colgante.webp",
+          "alt": "Lámpara colgante de mimbre encendida"
+        },
+        {
+          "ruta": "medios/productos/lampara-colgante-2.webp",
+          "alt": "Tres lámparas colgantes sobre una mesa"
+        }
+      ]
+    },
+    {
+      "id": "lampara-de-mesa",
+      "publicado": true,
+      "nombre": "Lámpara de mesa de cerámica",
+      "categoria": "iluminacion",
+      "precio": "Bs 320",
+      "etiqueta": "Oferta",
+      "agotado": false,
+      "destacado": false,
+      "frase": "Base de barro torneada a mano y pantalla de tela.",
+      "descripcion": "",
+      "ficha": [
+        {
+          "dato": "Alto",
+          "valor": "48 cm"
+        },
+        {
+          "dato": "Material",
+          "valor": "Barro y lino"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/lampara-de-mesa.webp",
+          "alt": "Lámpara de mesa con base de barro y pantalla crema"
+        }
+      ]
+    },
+    {
+      "id": "velas-de-soya",
+      "publicado": true,
+      "nombre": "Velas de soya, juego de 3",
+      "categoria": "iluminacion",
+      "precio": "Bs 55",
+      "etiqueta": "",
+      "agotado": true,
+      "destacado": false,
+      "frase": "Tres velas de cera de soya, de tres alturas.",
+      "descripcion": "Sin perfume, de combustión lenta.",
+      "ficha": [
+        {
+          "dato": "Duración",
+          "valor": "25 a 40 horas cada una"
+        }
+      ],
+      "imagenes": [
+        {
+          "ruta": "medios/productos/velas.webp",
+          "alt": "Tres velas de colores, encendidas"
+        }
+      ]
+    }
+  ]
+}

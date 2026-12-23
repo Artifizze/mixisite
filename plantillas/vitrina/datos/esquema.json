@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "documentos": {
+    "sitio": {
+      "titulo": "Datos del negocio",
+      "campos": {
+        "nombre": {
+          "tipo": "texto",
+          "max": 60,
+          "requerido": true,
+          "ayuda": "El nombre del negocio. Va arriba de cada página y en la pestaña del navegador."
+        },
+        "rubro": {
+          "tipo": "texto",
+          "max": 80,
+          "requerido": true,
+          "etiqueta": "Qué vende",
+          "ayuda": "Una línea corta, como «Cerámica y textiles para la casa, en Tarija»."
+        },
+        "descripcion": {
+          "tipo": "parrafos",
+          "max": 300,
+          "etiqueta": "Descripción para buscadores",
+          "ayuda": "Aparece en Google debajo del nombre. Dos o tres frases."
+        },
+        "logo": {
+          "tipo": "imagen",
+          "ayuda": "Opcional. Si no hay logo, se muestra el nombre escrito."
+        },
+        "aviso": {
+          "tipo": "texto",
+          "max": 120,
+          "etiqueta": "Aviso de arriba",
+          "ayuda": "Opcional. Una franja sobre el menú, como «Envíos a todo el país». Vacío, no se muestra."
+        },
+        "whatsapp": {
+          "tipo": "telefono",
+          "ayuda": "Con él, cada producto tiene su botón «Consultar por WhatsApp», con el nombre del producto ya escrito."
+        },
+        "telefono": {
+          "tipo": "telefono"
+        },
+        "correo": {
+          "tipo": "correo",
+          "etiqueta": "Correo público",
+          "ayuda": "Se muestra en la página."
+        },
+        "destinatario_formulario": {
+          "tipo": "correo",
+          "requerido": true,
+          "etiqueta": "Correo que recibe el formulario",
+          "ayuda": "A este correo llegan los mensajes del formulario. No se muestra."
+        },
+        "direccion": {
+          "tipo": "texto",
+          "max": 120,
+          "etiqueta": "Dirección"
+        },
+        "horario": {
+          "tipo": "texto",
+          "max": 120,
+          "ayuda": "Por ejemplo: «Lunes a sábado, de 9:00 a 19:00»."
+        },
+        "redes": {
+          "tipo": "lista",
+          "max": 6,
+          "etiqueta": "Redes sociales",
+          "campos": {
+            "red": {
+              "tipo": "texto",
+              "max": 30,
+              "requerido": true,
+              "ayuda": "Facebook, Instagram, TikTok…"
+            },
+            "enlace": {
+              "tipo": "enlace",
+              "requerido": true
+            }
+          }
+        }
+      }
+    },
+    "inicio": {
+      "titulo": "Inicio",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 90,
+          "requerido": true,
+          "ayuda": "La frase grande del comienzo."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400
+        },
+        "imagen": {
+          "tipo": "imagen"
+        },
+        "boton": {
+          "tipo": "texto",
+          "max": 30,
+          "etiqueta": "Texto del botón",
+          "ayuda": "Lleva al catálogo. Por ejemplo: «Ver el catálogo»."
+        },
+        "titulo_categorias": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de las categorías",
+          "ayuda": "Por ejemplo: «¿Qué estás buscando?»."
+        },
+        "titulo_destacados": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de los destacados",
+          "ayuda": "Aparecen los productos marcados «En la portada». Por ejemplo: «Lo más pedido»."
+        },
+        "titulo_pasos": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de «Cómo comprar»",
+          "ayuda": "Por ejemplo: «Cómo hacer tu pedido»."
+        },
+        "pasos": {
+          "tipo": "lista",
+          "max": 4,
+          "etiqueta": "Cómo comprar",
+          "ayuda": "Los pasos para pedir: elegir, consultar, pagar, recibir. Sin pasos, la sección no se muestra.",
+          "campos": {
+            "titulo": {
+              "tipo": "texto",
+              "max": 50,
+              "requerido": true
+            },
+            "texto": {
+              "tipo": "parrafos",
+              "max": 250
+            }
+          }
+        }
+      }
+    },
+    "catalogo": {
+      "titulo": "Catálogo",
+      "ruta": "catalogo",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "ayuda": "Por ejemplo: «Catálogo»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400,
+          "etiqueta": "Introducción",
+          "ayuda": "Aparece arriba del catálogo: precios, envíos, pedidos al por mayor…"
+        },
+        "nota_precios": {
+          "tipo": "texto",
+          "max": 160,
+          "etiqueta": "Nota de los precios",
+          "ayuda": "Opcional. Va al pie de cada producto, como «Precios en bolivianos, sujetos a disponibilidad»."
+        }
+      }
+    },
+    "nosotros": {
+      "titulo": "Nosotros",
+      "ruta": "nosotros",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "ayuda": "Por ejemplo: «Quiénes somos». Si la página queda sin texto, no aparece en el menú."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 2000
+        },
+        "imagen": {
+          "tipo": "imagen"
+        },
+        "datos": {
+          "tipo": "lista",
+          "max": 4,
+          "etiqueta": "Cifras",
+          "ayuda": "Opcional. Por ejemplo: «12» · «años en el mercado».",
+          "campos": {
+            "cifra": {
+              "tipo": "texto",
+              "max": 12,
+              "requerido": true
+            },
+            "texto": {
+              "tipo": "texto",
+              "max": 40,
+              "requerido": true
+            }
+          }
+        }
+      }
+    },
+    "contacto": {
+      "titulo": "Contacto",
+      "ruta": "contacto",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "ayuda": "Por ejemplo: «Escríbenos»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400
+        },
+        "formulario": {
+          "tipo": "interruptor",
+          "etiqueta": "Mostrar el formulario",
+          "ayuda": "Si se apaga, quedan el WhatsApp, el teléfono y el correo."
+        }
+      }
+    }
+  },
+  "colecciones": {
+    "categorias": {
+      "titulo": "Categorías",
+      "elemento": "categoría",
+      "ruta": "catalogo/{id}",
+      "columnas": ["nombre", "publicado"],
+      "campos": {
+        "nombre": {
+          "tipo": "texto",
+          "max": 40,
+          "requerido": true
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 300,
+          "ayuda": "Opcional. Aparece arriba de los productos de la categoría."
+        },
+        "imagen": {
+          "tipo": "imagen",
+          "ayuda": "La foto de la tarjeta de la categoría en el inicio y en el catálogo."
+        }
+      }
+    },
+    "productos": {
+      "titulo": "Productos",
+      "elemento": "producto",
+      "ruta": "productos/{id}",
+      "columnas": ["nombre", "categoria", "precio", "destacado", "publicado"],
+      "campos": {
+        "nombre": {
+          "tipo": "texto",
+          "max": 90,
+          "requerido": true
+        },
+        "categoria": {
+          "tipo": "referencia",
+          "coleccion": "categorias",
+          "requerido": true,
+          "etiqueta": "Categoría"
+        },
+        "precio": {
+          "tipo": "texto",
+          "max": 40,
+          "ayuda": "Opcional. Por ejemplo: «Bs 120» o «desde Bs 80». Vacío, se invita a consultar."
+        },
+        "etiqueta": {
+          "tipo": "texto",
+          "max": 20,
+          "ayuda": "Opcional. Una marca corta sobre la foto: «Nuevo», «Oferta», «Hecho a mano»."
+        },
+        "agotado": {
+          "tipo": "interruptor",
+          "etiqueta": "Agotado",
+          "ayuda": "Sigue a la vista, con el aviso «Agotado». Para esconderlo, despublíquelo."
+        },
+        "destacado": {
+          "tipo": "interruptor",
+          "etiqueta": "En la portada",
+          "ayuda": "Aparece en «destacados» del inicio."
+        },
+        "frase": {
+          "tipo": "texto",
+          "max": 160,
+          "ayuda": "Una línea que lo resume, debajo del nombre."
+        },
+        "descripcion": {
+          "tipo": "parrafos",
+          "max": 2000,
+          "etiqueta": "Descripción"
+        },
+        "ficha": {
+          "tipo": "lista",
+          "max": 12,
+          "etiqueta": "Ficha",
+          "ayuda": "Datos sueltos, como «Medidas» · «30 × 20 cm» o «Material» · «Barro cocido».",
+          "campos": {
+            "dato": {
+              "tipo": "texto",
+              "max": 30,
+              "requerido": true
+            },
+            "valor": {
+              "tipo": "texto",
+              "max": 120,
+              "requerido": true
+            }
+          }
+        },
+        "imagenes": {
+          "tipo": "galeria",
+          "min": 1,
+          "max": 10,
+          "etiqueta": "Fotos",
+          "ayuda": "La primera es la de la tarjeta. Escriba en cada foto qué se ve."
+        }
+      }
+    }
+  }
+}

@@ -45,7 +45,7 @@ carencia.
 Necesita PHP 8.1 o más nuevo, con GD (WebP), y HTTPS.
 
 1. Descargue una plantilla desde [las versiones](../../releases/latest)
-   (por ejemplo `oficio-0.6.0.zip`): trae el sitio y el editor.
+   (por ejemplo `oficio-0.7.0.zip` o `vitrina-0.7.0.zip`): trae el sitio y el editor.
 2. Súbala por FTP: el contenido de `public_html/` en la carpeta pública, y
    `mixisite/`, `datos/` y `sitio/` al lado, fuera de la web.
 3. Abra `https://su-dominio/editor/`. El editor revisa el hospedaje y le pide
@@ -64,7 +64,7 @@ recuperar la clave) están en el `LEEME.md` de cada plantilla.
 | | |
 |---|---|
 | **[Oficio](plantillas/oficio/)** | Una página para autónomos y negocios chicos: servicios, trabajos, opiniones, preguntas y contacto con WhatsApp. [Demo](https://mixi-site.com/demos/oficio/) |
-| Vitrina | Catálogo de productos por categorías *(próximamente)* |
+| **[Vitrina](plantillas/vitrina/)** | Catálogo de productos por categorías para comercios sin tienda en línea: fichas con fotos, buscador y consulta por WhatsApp. [Demo](https://mixi-site.com/demos/vitrina/) |
 | Mesa | Restaurantes y cafés: la carta, horarios y pedidos *(próximamente)* |
 | Consulta | Consultorios y despachos *(próximamente)* |
 | Estudio | Portafolio con una página por proyecto *(próximamente)* |
@@ -81,7 +81,7 @@ sitio-base/    piezas comunes de los sitios: lector del contenido y correo del f
 web/           el sitio mixi-site.com (HTML estático)
 docs/marca/    el isotipo y el logotipo
 herramientas/  empaquetar.py (arma los zip), validar.py (valida contenido contra el esquema),
-               probar-instalar.sh (prueba la instalación sin terminal),
+               probar-instalar.sh (prueba la instalación sin terminal; `probar-instalar.sh vitrina`),
                publicar-version.sh (publica una versión en GitHub con sus zip)
 ```
 

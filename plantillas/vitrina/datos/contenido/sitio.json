@@ -1,0 +1,23 @@
+{
+  "nombre": "Jacarandá",
+  "rubro": "Cerámica, textiles y objetos para la casa, en Tarija",
+  "descripcion": "Tienda de objetos hechos a mano por artesanos del sur de Bolivia: tazas y jarras de cerámica, mantas de lana, cestería e iluminación. Consultas y pedidos por WhatsApp.",
+  "logo": null,
+  "aviso": "Envíos a todo el país · Pedidos por WhatsApp",
+  "whatsapp": "70000000",
+  "telefono": "4 6000000",
+  "correo": "hola@example.com",
+  "destinatario_formulario": "hola@example.com",
+  "direccion": "Calle La Madrid 456, Tarija",
+  "horario": "Lunes a sábado, de 9:30 a 13:00 y de 15:30 a 20:00",
+  "redes": [
+    {
+      "red": "Facebook",
+      "enlace": "https://www.facebook.com/"
+    },
+    {
+      "red": "Instagram",
+      "enlace": "https://www.instagram.com/"
+    }
+  ]
+}

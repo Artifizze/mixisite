@@ -1,0 +1,44 @@
+{
+  "elementos": [
+    {
+      "id": "ceramica",
+      "publicado": true,
+      "nombre": "Cerámica",
+      "texto": "Tazas, jarras y fuentes de barro cocido y esmaltado, aptas para el uso diario.",
+      "imagen": {
+        "ruta": "medios/categorias/ceramica.webp",
+        "alt": "Una taza, una jarra y un plato de cerámica"
+      }
+    },
+    {
+      "id": "textiles",
+      "publicado": true,
+      "nombre": "Textiles",
+      "texto": "Mantas, cojines y caminos de mesa tejidos en telar, en lana de oveja y de llama.",
+      "imagen": {
+        "ruta": "medios/categorias/textiles.webp",
+        "alt": "Una manta a rayas y un cojín azul con un rombo"
+      }
+    },
+    {
+      "id": "cesteria",
+      "publicado": true,
+      "nombre": "Cestería",
+      "texto": "Canastos, paneras e individuales de paja y totora, trenzados a mano.",
+      "imagen": {
+        "ruta": "medios/categorias/cesteria.webp",
+        "alt": "Un canasto con asa y un individual redondo de paja"
+      }
+    },
+    {
+      "id": "iluminacion",
+      "publicado": true,
+      "nombre": "Iluminación",
+      "texto": "Lámparas de mimbre y de cerámica, y velas de cera de soya.",
+      "imagen": {
+        "ruta": "medios/categorias/iluminacion.webp",
+        "alt": "Tres lámparas colgantes encendidas"
+      }
+    }
+  ]
+}

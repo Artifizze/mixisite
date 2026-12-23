@@ -1,0 +1,22 @@
+{
+  "titulo": "Quiénes somos",
+  "texto": "Jacarandá abrió en 2014 como un puesto de feria y hoy es una tienda chica en el centro de Tarija.\n\nTrabajamos con doce talleres familiares de ceramistas, tejedoras y cesteros. Les compramos a precio justo, los visitamos y elegimos juntos las piezas que llegan a la tienda.\n\nSi buscas un regalo, algo para tu casa o piezas para tu café o tu hotel, cuéntanos qué necesitas.",
+  "imagen": {
+    "ruta": "medios/nosotros/tienda.webp",
+    "alt": "Frente de la tienda Jacarandá, con su toldo verde y la vidriera"
+  },
+  "datos": [
+    {
+      "cifra": "12",
+      "texto": "talleres de artesanos"
+    },
+    {
+      "cifra": "2014",
+      "texto": "año en que empezamos"
+    },
+    {
+      "cifra": "9",
+      "texto": "departamentos con envíos"
+    }
+  ]
+}

@@ -1,21 +1,24 @@
 #!/usr/bin/env bash
 # Prueba la instalación y la recuperación sin terminal (llave por FTP) sobre una
-# copia limpia de la plantilla Oficio, sin usuarios, con el servidor de PHP.
-# Uso: herramientas/probar-instalar.sh [paquete.zip]
+# copia limpia de una plantilla, sin usuarios, con el servidor de PHP.
+# Uso: herramientas/probar-instalar.sh [paquete.zip | plantilla]
+#   Sin nada, prueba la plantilla oficio. Con un nombre (vitrina), esa plantilla.
 #   Con un zip de empaquetar.py, prueba exactamente lo que se descarga.
 set -u
 RAIZ=$(cd "$(dirname "$0")/.." && pwd)
 T=$(mktemp -d)
 trap 'kill $PID 2>/dev/null; rm -rf "$T"' EXIT
-if [ $# -ge 1 ]; then
+if [ $# -ge 1 ] && [ "${1%.zip}" != "$1" ]; then
   mkdir "$T/zip" && unzip -q "$1" -d "$T/zip" && mv "$T/zip"/* "$T/cuenta"
 else
-  cp -rL "$RAIZ/plantillas/oficio" "$T/cuenta"
+  cp -rL "$RAIZ/plantillas/${1:-oficio}" "$T/cuenta"
 fi
 C="$T/cuenta"
+# Una foto cualquiera del contenido de ejemplo, para ver que se sirve.
+FOTO=$(cd "$C/public_html" && find medios -name '*.webp' ! -name '*-m.webp' | sort | head -1)
 rm -rf "$C/datos/usuarios.json"* "$C/datos/historial" "$C/datos/registro" "$C/datos/sesiones" "$C/datos/correo.php" "$C/herramientas"
 PUERTO=$((20000 + RANDOM % 20000))
-(cd "$C" && php -S 127.0.0.1:$PUERTO -t public_html public_html/index.php >"$T/servidor.log" 2>&1) & PID=$!
+(cd "$C" && exec php -S 127.0.0.1:$PUERTO -t public_html public_html/index.php >"$T/servidor.log" 2>&1) & PID=$!
 sleep 0.7
 U="http://127.0.0.1:$PUERTO/editor"
 ok=0; mal=0
@@ -27,7 +30,7 @@ enviar() { local j=$1 r=$2; shift 2; local t; t=$(csrf "$j" "$r"); curl -s -o "$
 
 # 0. El sitio se ve aunque el editor no esté instalado
 prueba "sitio" "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PUERTO/")" "200"
-prueba "foto" "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PUERTO/medios/portada/taller.webp")" "200"
+prueba "foto" "$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PUERTO/$FOTO")" "200"
 
 # 1. Sin usuarios, todo lleva a la instalación
 prueba "editor sin usuarios" "$(codigo a "$U/")" "303 $U/instalar/"
