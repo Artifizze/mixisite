@@ -1,0 +1,20 @@
+{
+  "titulo": "Lo que dicen nuestros clientes",
+  "opiniones": [
+    {
+      "texto": "Nos hicieron la cocina en tres semanas, como dijeron. Vinieron a medir dos veces para que todo calce.",
+      "nombre": "Carla V.",
+      "detalle": "Cocina a medida"
+    },
+    {
+      "texto": "Restauraron el ropero de mi abuela y quedó mejor que nuevo. Muy cuidadosos.",
+      "nombre": "Jorge P.",
+      "detalle": "Restauración"
+    },
+    {
+      "texto": "La mesa es preciosa y el precio fue el del presupuesto, sin agregados.",
+      "nombre": "Lucía M.",
+      "detalle": "Mesa de comedor"
+    }
+  ]
+}

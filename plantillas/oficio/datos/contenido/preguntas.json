@@ -1,0 +1,21 @@
+{
+  "titulo": "Preguntas frecuentes",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuánto tarda un encargo?",
+      "respuesta": "Depende del mueble: una mesa, unas dos semanas; una cocina completa, entre tres y cinco. Te damos la fecha al aprobar el presupuesto."
+    },
+    {
+      "pregunta": "¿El presupuesto tiene costo?",
+      "respuesta": "No. La visita para medir y el presupuesto son gratis dentro de la ciudad."
+    },
+    {
+      "pregunta": "¿Cómo se paga?",
+      "respuesta": "La mitad al aprobar el diseño y el resto al entregar. Aceptamos transferencia y QR."
+    },
+    {
+      "pregunta": "¿Hacen envíos a otras ciudades?",
+      "respuesta": "Sí, coordinamos el transporte. La instalación fuera de Cochabamba se cotiza aparte."
+    }
+  ]
+}

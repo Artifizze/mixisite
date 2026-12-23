@@ -1,0 +1,22 @@
+{
+  "titulo": "Quiénes somos",
+  "texto": "Taller Molle nació en 2011 en el garaje de la casa familiar. Hoy somos cuatro carpinteros y seguimos trabajando igual: pocos encargos a la vez, bien terminados.\n\nNos gusta la madera que se nota. Por eso usamos ensambles tradicionales donde se puede, y aceites y barnices al agua que cuidan tu casa y a quien los aplica.\n\n(Negocio ficticio: este es el sitio de demostración de la plantilla Oficio de MixiSite.)",
+  "imagen": {
+    "ruta": "medios/sobre/equipo.webp",
+    "alt": "Tres carpinteros con delantal en el taller"
+  },
+  "datos": [
+    {
+      "cifra": "15",
+      "texto": "años de oficio"
+    },
+    {
+      "cifra": "600+",
+      "texto": "muebles entregados"
+    },
+    {
+      "cifra": "2",
+      "texto": "años de garantía"
+    }
+  ]
+}

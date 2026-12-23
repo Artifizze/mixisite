@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MixiSite frente a WordPress · MixiSite</title>
+<meta name="description" content="Un sitio real migrado de WordPress a MixiSite: de 616 MB y 15.551 archivos a 19 MB y unos 680. Qué se gana, qué se pierde y cuándo conviene cada uno.">
+<meta property="og:title" content="MixiSite frente a WordPress">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/web.css?v=1">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="ancho cabecera__fila">
+    <a class="marca" href="../"><img src="../img/isotipo.svg" alt="" width="34" height="34"><span class="marca__nombre"><b>Mixi</b>Site</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="menu__opcional" href="../#como-funciona">Cómo funciona</a>
+      <a href="../plantillas/">Plantillas</a>
+      <a href="./" aria-current="page">Frente a WordPress</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="portada">
+    <div class="ancho angosto">
+      <span class="etiqueta">Un caso real</span>
+      <h1>MixiSite frente a WordPress</h1>
+      <p class="portada__bajada">WordPress es una herramienta enorme y muy capaz. Para un sitio que solo necesita cambiar textos y fotos, casi todo ese tamaño es costo: espacio, actualizaciones y puertas abiertas. Lo medimos en un sitio real.</p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--azul">
+    <div class="ancho">
+      <header class="cabeza">
+        <h2>El mismo sitio, medido archivo por archivo</h2>
+        <p>Un catálogo de unos cien productos, con noticias, páginas institucionales y formulario de contacto, migrado en diciembre de 2026. Las direcciones viejas siguen funcionando.</p>
+      </header>
+      <div class="barras" role="img" aria-label="Espacio total: 616 MB con WordPress y 19 MB con MixiSite">
+        <div>
+          <div class="barra__rotulo"><strong>WordPress</strong><span>616 MB · 15.551 archivos · base de datos</span></div>
+          <div class="barra__pista"><div class="barra__relleno" style="width: 100%"></div></div>
+        </div>
+        <div>
+          <div class="barra__rotulo"><strong>MixiSite</strong><span>19 MB · unos 680 archivos · sin base de datos</span></div>
+          <div class="barra__pista"><div class="barra__relleno barra__relleno--mx" style="width: 3.1%"></div></div>
+        </div>
+      </div>
+      <p class="suave" style="margin-top: 24px">Unas 32 veces menos espacio y 23 veces menos archivos.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="ancho">
+      <header class="cabeza">
+        <h2>Dónde está la diferencia</h2>
+        <p>Separamos lo que es el gestor, lo que es el diseño del sitio y lo que es el contenido.</p>
+      </header>
+      <div class="tabla-envoltura">
+        <table class="tabla">
+          <thead><tr><th scope="col"></th><th scope="col">WordPress</th><th scope="col">MixiSite</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Gestor<br><span class="nota">núcleo, plugins, temas sin usar, traducciones, caché</span></th><td>~11.900 archivos<br>~262 MB</td><td class="mx">38 archivos<br>0,2 MB</td></tr>
+            <tr><th scope="row">Diseño del sitio<br><span class="nota">tema activo o plantillas propias</span></th><td>717 archivos<br>23 MB</td><td class="mx">33 archivos<br>0,4 MB</td></tr>
+            <tr><th scope="row">Contenido<br><span class="nota">textos y fotos</span></th><td>2.929 archivos · 301 MB<br>más una base de datos de 30 MB</td><td class="mx">607 archivos · 18,5 MB<br>sin base de datos</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Total</th><td>15.551 archivos · ~616 MB</td><td class="mx">~680 archivos · ~19 MB</td></tr></tfoot>
+        </table>
+      </div>
+      <div class="dos" style="margin-top: 32px">
+        <div>
+          <h3>El gestor</h3>
+          <p class="suave">Solo un plugin de caché traía más de 4.000 archivos, entre ellos una biblioteca completa para servicios de Amazon. El constructor de páginas ocupaba 60 MB. Había cuatro temas instalados que no se usaban. El editor de MixiSite son 38 archivos, y es el mismo en todos los sitios.</p>
+        </div>
+        <div>
+          <h3>Las fotos</h3>
+          <p class="suave">WordPress guarda cada foto en varios tamaños y no borra las que dejan de usarse. MixiSite guarda dos: la foto, achicada a un máximo de 2000 px, y una miniatura. Las mismas fotos pasaron de 301 MB a 18 MB.</p>
+        </div>
+      </div>
+      <p class="nota" style="margin-top: 16px">El peso del gestor y del diseño es parecido en cualquier sitio. El del contenido depende de cada uno: un sitio con muchas fotos va a pesar más.</p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--suave">
+    <div class="ancho">
+      <header class="cabeza"><h2>Lo que se gana</h2></header>
+      <div class="dos">
+        <div class="tarjeta">
+          <h3>Menos puertas para atacar</h3>
+          <p class="suave">No hay plugins de terceros ni páginas de acceso conocidas por todos. El editor es una sola puerta, con inicio de sesión fuerte, límite de intentos, y escritura solo en el contenido y las fotos.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Rápido sin hacer nada</h3>
+          <p class="suave">La página se arma leyendo un archivo, sin consultas a una base de datos: alrededor de un milisegundo por página. No hace falta plugin de caché.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Casi sin mantenimiento</h3>
+          <p class="suave">No hay núcleo, temas ni plugins que actualizar cada mes, ni actualizaciones que rompan el sitio.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Nadie rompe el diseño</h3>
+          <p class="suave">Solo se edita lo declarado. El texto se guarda como texto: no se puede pegar HTML ni código.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Historial de cada cambio</h3>
+          <p class="suave">Cada guardado deja una copia de lo anterior, con quién lo cambió y cuándo. Quien administra el sitio puede volver atrás cualquier cambio.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Tus datos, legibles</h3>
+          <p class="suave">El contenido son archivos de texto que cualquiera puede leer. Respaldar o mudar el sitio es copiar carpetas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="ancho dos">
+      <div>
+        <h2>Lo que se pierde</h2>
+        <p class="suave">Preferimos decirlo claro.</p>
+        <ul class="lista lista--no">
+          <li><strong>No instalas funciones con un clic.</strong> Una sección nueva o un campo más los agrega quien hizo el sitio.</li>
+          <li><strong>No hay ecosistema de plugins.</strong> Tienda, reservas o boletín se resuelven con un servicio externo, o no son para MixiSite.</li>
+          <li><strong>El editor es simple a propósito.</strong> No arrastras bloques ni editas sobre la página: llenas formularios.</li>
+          <li><strong>Es un proyecto joven.</strong> Tiene un primer sitio real en marcha y una comunidad por armar.</li>
+        </ul>
+      </div>
+      <div class="tarjeta" id="cuando-wordpress">
+        <h3>Cuándo conviene WordPress (u otra cosa)</h3>
+        <ul class="lista lista--no">
+          <li>Tienda en línea con carrito y pagos</li>
+          <li>Reservas o turnos con calendario</li>
+          <li>Un blog o un medio con muchos autores</li>
+          <li>Sitios en varios idiomas</li>
+          <li>Cuando quieres cambiar el diseño tú mismo, seguido</li>
+        </ul>
+        <p class="suave" style="margin: 16px 0 0">Para todo lo demás (presentar tu negocio, mostrar lo que haces, recibir consultas), un sitio simple alcanza y sobra.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--suave">
+    <div class="ancho angosto">
+      <h2>Pruébalo con una plantilla</h2>
+      <p class="grande suave">La plantilla Oficio es un sitio de una página para autónomos y negocios chicos, con su editor ya preparado.</p>
+      <p class="botones"><a class="boton" href="../plantillas/">Ver las plantillas</a> <a class="boton boton--linea" href="../demos/oficio/">Ver la demostración</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="ancho pie__fila">
+    <a class="marca" href="../"><img src="../img/isotipo.svg" alt="" width="34" height="34"><span class="marca__nombre"><b>Mixi</b>Site</span></a>
+    <p>Un proyecto de <a href="https://patuju.net/">Patujú</a> · Código abierto, licencia MIT</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# --- Privado: nunca va al repositorio público ---
+# Sitios reales de clientes
+/ejemplos/
+# Paquetes armados para subir y zip de descarga (van como adjuntos de cada versión en GitHub)
+/publicaciones/
+# Notas internas de trabajo (clientes, hospedaje, accesos)
+/CLAUDE.md
+# Diseño v1: tiene detalles del primer cliente; se publica cuando haya una versión limpia
+/docs/diseno-v1.md
+# Publicación de mixi-site.com y de la prueba (usa herramientas privadas)
+/herramientas/publicar-web.py
+/herramientas/privados.txt
+
+# --- Datos de cada instalación (también de las pruebas locales de las plantillas) ---
+**/datos/usuarios.json
+**/datos/correo.php
+**/datos/llave.txt
+**/datos/historial/
+**/datos/registro/
+**/datos/sesiones/
+*.lock
+
+# --- Basura del sistema y del editor de texto ---
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/

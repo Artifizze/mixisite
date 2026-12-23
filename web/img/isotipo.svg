@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>MixiSite</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f74dc"/><stop offset="1" stop-color="#143c82"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#g)"/>
+<path d="M118 380 Q118 408 146 408 L366 408 Q394 408 394 380 L394 196 L382 104 L314 158 L198 158 L130 104 L118 196 Z" fill="none" stroke="#fff" stroke-width="30" stroke-linejoin="round"/>
+<rect x="166" y="222" width="76" height="76" rx="18" fill="#ffd166"/>
+<rect x="270" y="222" width="76" height="76" rx="18" fill="#ffd166"/>
+<path d="M240 326 L272 326 L256 344 Z" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+</svg>

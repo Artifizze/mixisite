@@ -1,0 +1,30 @@
+{
+  "titulo": "Trabajos recientes",
+  "texto": "Algunos de los muebles que entregamos este año.",
+  "fotos": [
+    {
+      "ruta": "medios/trabajos/cocina.webp",
+      "alt": "Cocina de madera clara con alacenas abiertas"
+    },
+    {
+      "ruta": "medios/trabajos/mesa.webp",
+      "alt": "Mesa de comedor de nogal para seis personas"
+    },
+    {
+      "ruta": "medios/trabajos/repisa.webp",
+      "alt": "Repisa flotante con libros y plantas"
+    },
+    {
+      "ruta": "medios/trabajos/silla.webp",
+      "alt": "Silla de madera con asiento tejido"
+    },
+    {
+      "ruta": "medios/trabajos/ropero.webp",
+      "alt": "Ropero de dos puertas con tiradores de cuero"
+    },
+    {
+      "ruta": "medios/trabajos/banco.webp",
+      "alt": "Banco de entrada con zapatero"
+    }
+  ]
+}

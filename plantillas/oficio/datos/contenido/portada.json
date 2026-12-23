@@ -1,0 +1,9 @@
+{
+  "titulo": "Muebles hechos a tu medida, para durar toda la vida",
+  "texto": "Diseñamos contigo, elegimos la madera juntos y lo fabricamos en nuestro taller. Sin muebles de catálogo ni sorpresas en el precio.",
+  "imagen": {
+    "ruta": "medios/portada/taller.webp",
+    "alt": "Banco de trabajo del taller, con herramientas y una silla a medio armar"
+  },
+  "boton": "Pide tu presupuesto"
+}

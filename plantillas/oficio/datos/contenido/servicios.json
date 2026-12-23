@@ -1,0 +1,26 @@
+{
+    "titulo": "Lo que hacemos",
+    "texto": "Trabajamos con madera maciza de la región, secada como corresponde. Cada encargo empieza con una visita para medir y escuchar qué necesitas.",
+    "servicios": [
+        {
+            "nombre": "Cocinas a medida",
+            "texto": "Muebles altos y bajos, mesadas y alacenas pensadas para tu espacio y tu forma de cocinar.",
+            "precio": "desde Bs 6.500"
+        },
+        {
+            "nombre": "Roperos y vestidores",
+            "texto": "Aprovechamos cada centímetro, con cajones, barrales y puertas corredizas o de abrir.",
+            "precio": "desde Bs 3.800"
+        },
+        {
+            "nombre": "Mesas y sillas",
+            "texto": "Comedores para cuatro o para doce, con la madera y el acabado que elijas.",
+            "precio": "desde Bs 2.200"
+        },
+        {
+            "nombre": "Restauración",
+            "texto": "Devolvemos la vida a ese mueble de la familia: lijado, reparación de uniones y barniz nuevo.",
+            "precio": ""
+        }
+    ]
+}

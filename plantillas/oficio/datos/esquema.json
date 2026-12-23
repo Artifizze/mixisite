@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "documentos": {
+    "sitio": {
+      "titulo": "Datos del negocio",
+      "campos": {
+        "nombre": {
+          "tipo": "texto",
+          "max": 60,
+          "requerido": true,
+          "ayuda": "El nombre del negocio o el suyo. Va arriba de la página y en la pestaña del navegador."
+        },
+        "oficio": {
+          "tipo": "texto",
+          "max": 80,
+          "requerido": true,
+          "etiqueta": "A qué se dedica",
+          "ayuda": "Una línea corta, como «Carpintería a medida en Cochabamba»."
+        },
+        "descripcion": {
+          "tipo": "parrafos",
+          "max": 300,
+          "etiqueta": "Descripción para buscadores",
+          "ayuda": "Aparece en Google debajo del nombre. Dos o tres frases."
+        },
+        "logo": {
+          "tipo": "imagen",
+          "ayuda": "Opcional. Si no hay logo, se muestra el nombre escrito."
+        },
+        "whatsapp": {
+          "tipo": "telefono",
+          "ayuda": "Con él aparecen los botones de WhatsApp."
+        },
+        "telefono": {
+          "tipo": "telefono"
+        },
+        "correo": {
+          "tipo": "correo",
+          "etiqueta": "Correo público",
+          "ayuda": "Se muestra en la página."
+        },
+        "destinatario_formulario": {
+          "tipo": "correo",
+          "requerido": true,
+          "etiqueta": "Correo que recibe el formulario",
+          "ayuda": "A este correo llegan los mensajes del formulario. No se muestra."
+        },
+        "direccion": {
+          "tipo": "texto",
+          "max": 120,
+          "etiqueta": "Dirección"
+        },
+        "horario": {
+          "tipo": "texto",
+          "max": 120,
+          "ayuda": "Por ejemplo: «Lunes a viernes, de 8:30 a 18:00»."
+        },
+        "redes": {
+          "tipo": "lista",
+          "max": 6,
+          "etiqueta": "Redes sociales",
+          "campos": {
+            "red": {
+              "tipo": "texto",
+              "max": 30,
+              "requerido": true,
+              "ayuda": "Facebook, Instagram, TikTok…"
+            },
+            "enlace": {
+              "tipo": "enlace",
+              "requerido": true
+            }
+          }
+        }
+      }
+    },
+    "portada": {
+      "titulo": "Portada",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 90,
+          "requerido": true,
+          "ayuda": "La frase grande del comienzo."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400
+        },
+        "imagen": {
+          "tipo": "imagen"
+        },
+        "boton": {
+          "tipo": "texto",
+          "max": 30,
+          "etiqueta": "Texto del botón",
+          "ayuda": "Si hay WhatsApp, el botón abre una conversación. Si no, lleva al formulario."
+        }
+      }
+    },
+    "servicios": {
+      "titulo": "Servicios",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Lo que hacemos»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400,
+          "etiqueta": "Introducción"
+        },
+        "servicios": {
+          "tipo": "lista",
+          "max": 12,
+          "campos": {
+            "nombre": {
+              "tipo": "texto",
+              "max": 60,
+              "requerido": true
+            },
+            "texto": {
+              "tipo": "parrafos",
+              "max": 400
+            },
+            "precio": {
+              "tipo": "texto",
+              "max": 40,
+              "ayuda": "Opcional. Por ejemplo: «desde Bs 450»."
+            }
+          }
+        }
+      }
+    },
+    "sobre": {
+      "titulo": "Quiénes somos",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Quiénes somos»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 1500
+        },
+        "imagen": {
+          "tipo": "imagen"
+        },
+        "datos": {
+          "tipo": "lista",
+          "max": 4,
+          "etiqueta": "Cifras",
+          "ayuda": "Opcional. Hasta cuatro, como «15 años» de oficio.",
+          "campos": {
+            "cifra": {
+              "tipo": "texto",
+              "max": 12,
+              "requerido": true
+            },
+            "texto": {
+              "tipo": "texto",
+              "max": 40,
+              "requerido": true
+            }
+          }
+        }
+      }
+    },
+    "trabajos": {
+      "titulo": "Trabajos",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Trabajos recientes»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400,
+          "etiqueta": "Introducción"
+        },
+        "fotos": {
+          "tipo": "galeria",
+          "max": 24,
+          "ayuda": "Escriba en cada foto qué se ve: lo leen los buscadores y quien no ve la imagen."
+        }
+      }
+    },
+    "opiniones": {
+      "titulo": "Opiniones",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Lo que dicen nuestros clientes»."
+        },
+        "opiniones": {
+          "tipo": "lista",
+          "max": 9,
+          "campos": {
+            "texto": {
+              "tipo": "parrafos",
+              "max": 500,
+              "requerido": true
+            },
+            "nombre": {
+              "tipo": "texto",
+              "max": 60,
+              "requerido": true
+            },
+            "detalle": {
+              "tipo": "texto",
+              "max": 60,
+              "ayuda": "Por ejemplo: «Cocina a medida, 2026»."
+            }
+          }
+        }
+      }
+    },
+    "preguntas": {
+      "titulo": "Preguntas frecuentes",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Preguntas frecuentes»."
+        },
+        "preguntas": {
+          "tipo": "lista",
+          "max": 12,
+          "campos": {
+            "pregunta": {
+              "tipo": "texto",
+              "max": 150,
+              "requerido": true
+            },
+            "respuesta": {
+              "tipo": "parrafos",
+              "max": 800,
+              "requerido": true
+            }
+          }
+        }
+      }
+    },
+    "contacto": {
+      "titulo": "Contacto",
+      "ruta": "",
+      "campos": {
+        "titulo": {
+          "tipo": "texto",
+          "max": 60,
+          "etiqueta": "Título de la sección",
+          "ayuda": "Por ejemplo: «Hablemos»."
+        },
+        "texto": {
+          "tipo": "parrafos",
+          "max": 400
+        },
+        "formulario": {
+          "tipo": "interruptor",
+          "etiqueta": "Mostrar el formulario",
+          "ayuda": "Si se apaga, quedan el WhatsApp, el teléfono y el correo."
+        }
+      }
+    }
+  },
+  "colecciones": {}
+}

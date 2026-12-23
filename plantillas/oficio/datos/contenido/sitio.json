@@ -1,0 +1,22 @@
+{
+  "nombre": "Taller Molle",
+  "oficio": "Carpintería a medida en Cochabamba",
+  "descripcion": "Muebles de madera maciza hechos a medida: cocinas, roperos, mesas y repisas. Diseñamos contigo, fabricamos en nuestro taller e instalamos en tu casa.",
+  "logo": null,
+  "whatsapp": "70000000",
+  "telefono": "4 4000000",
+  "correo": "hola@example.com",
+  "destinatario_formulario": "hola@example.com",
+  "direccion": "Calle Los Molles 123, Cochabamba",
+  "horario": "Lunes a viernes de 8:30 a 18:00; sábados hasta las 12:30",
+  "redes": [
+    {
+      "red": "Facebook",
+      "enlace": "https://www.facebook.com/"
+    },
+    {
+      "red": "Instagram",
+      "enlace": "https://www.instagram.com/"
+    }
+  ]
+}
