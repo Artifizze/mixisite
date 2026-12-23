@@ -8,7 +8,7 @@
 <meta property="og:title" content="MixiSite · Un sitio simple, que tú mismo actualizas">
 <meta property="og:description" content="Un editor liviano para sitios hechos a medida. Libre y gratis.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/web.css?v=1">
+<link rel="stylesheet" href="css/web.css?v=2">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -20,6 +20,7 @@
       <a class="menu__opcional" href="#como-funciona">Cómo funciona</a>
       <a href="plantillas/">Plantillas</a>
       <a href="frente-a-wordpress/">Frente a WordPress</a>
+      <a href="#obtener">Obtener</a>
     </nav>
   </div>
 </header>
@@ -36,6 +37,7 @@
           <a class="boton" href="plantillas/">Ver las plantillas</a>
           <a class="boton boton--linea" href="frente-a-wordpress/">MixiSite frente a WordPress</a>
         </p>
+        <p class="portada__hospedaje"><a href="#obtener">¿No quieres instalar nada? Hospédalo con Patujú y viene listo para usar →</a></p>
       </div>
       <div class="ventana" aria-hidden="true">
         <div class="ventana__barra"><span></span><span></span><span></span></div>
@@ -169,23 +171,35 @@
     </div>
   </section>
 
-  <section class="seccion seccion--suave" id="libre">
-    <div class="ancho dos">
-      <div>
-        <h2>Libre y gratis</h2>
-        <p class="grande suave">MixiSite es código abierto, con licencia MIT. Lo puedes usar, estudiar y modificar, para tus sitios o los de tus clientes, sin pagar nada.</p>
-        <ul class="lista">
-          <li>Funciona en un hospedaje común con PHP 8.2 o más nuevo</li>
-          <li>No necesita base de datos: el contenido vive en archivos</li>
-          <li>Se instala copiando carpetas, incluso solo por FTP</li>
-          <li>Respaldar o mudar un sitio es copiar sus carpetas</li>
-        </ul>
-        <p class="botones"><span class="boton boton--linea" aria-disabled="true">El código, muy pronto en GitHub</span></p>
-      </div>
-      <div class="tarjeta">
-        <h3>¿Prefieres que te lo hagamos?</h3>
-        <p class="suave">MixiSite nació en Patujú, donde diseñamos y hospedamos sitios desde 2004. Podemos diseñar tu sitio a medida, o adaptar una plantilla con tus colores y tu contenido, y dejarlo funcionando.</p>
-        <p class="botones"><a class="boton" href="https://patuju.net/#contacto">Hablar con Patujú</a></p>
+  <section class="seccion seccion--suave" id="obtener">
+    <div class="ancho">
+      <h2>Obtener MixiSite</h2>
+      <p class="grande suave" style="max-width: 720px">Dos caminos, el mismo MixiSite. El código es libre: lo que se paga, si quieres, es no tener que hacer nada.</p>
+      <div class="dos caminos">
+        <div class="tarjeta camino">
+          <p class="camino__etiqueta">Hazlo tú · libre y gratis</p>
+          <h3>Descárgalo e instálalo</h3>
+          <p class="suave">Código abierto, con licencia MIT: úsalo, estúdialo y modifícalo, para tus sitios o los de tus clientes, sin pagar nada.</p>
+          <ul class="lista">
+            <li>Un hospedaje común con PHP 8.1 o más nuevo</li>
+            <li>Sin base de datos: el contenido vive en archivos</li>
+            <li>Se instala solo por FTP, sin terminal</li>
+            <li>Respaldar o mudar un sitio es copiar sus carpetas</li>
+          </ul>
+          <p class="botones"><a class="boton" href="https://github.com/Artifizze/mixisite/releases/latest">Descargar Oficio</a> <a class="boton boton--linea" href="https://github.com/Artifizze/mixisite">Ver en GitHub</a></p>
+        </div>
+        <div class="tarjeta camino camino--listo">
+          <p class="camino__etiqueta">Te lo dejamos listo · hospedaje Patujú</p>
+          <h3>Hospédalo con Patujú</h3>
+          <p class="suave">Tu sitio viene con MixiSite instalado y configurado. Tú solo entras y cambias tus textos y tus fotos.</p>
+          <ul class="lista">
+            <li>Tu dominio, con HTTPS</li>
+            <li>El correo del formulario de contacto, funcionando</li>
+            <li>Copias de seguridad y actualizaciones del editor, por nuestra cuenta</li>
+            <li>Una plantilla adaptada a tus colores, o un diseño a medida</li>
+          </ul>
+          <p class="botones"><a class="boton" href="https://patuju.net/#planes">Ver los planes</a> <a class="boton boton--linea" href="https://patuju.net/#contacto">Hablar con Patujú</a></p>
+        </div>
       </div>
     </div>
   </section>
@@ -195,7 +209,7 @@
 <footer class="pie">
   <div class="ancho pie__fila">
     <a class="marca" href="./"><img src="img/isotipo.svg" alt="" width="34" height="34"><span class="marca__nombre"><b>Mixi</b>Site</span></a>
-    <p>Un proyecto de <a href="https://patuju.net/">Patujú</a> · Código abierto, licencia MIT</p>
+    <p>Un proyecto de <a href="https://patuju.net/">Patujú</a> · <a href="https://github.com/Artifizze/mixisite">Código abierto en GitHub</a>, licencia MIT</p>
   </div>
 </footer>
 </body>

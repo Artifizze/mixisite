@@ -145,6 +145,17 @@ p { margin: 0 0 1em; }
 .pie a { color: var(--suave); }
 
 /* ---------- celular ---------- */
+/* Obtener MixiSite: los dos caminos */
+.caminos { margin-top: 28px; align-items: stretch; }
+.camino { display: flex; flex-direction: column; border-top: 5px solid var(--borde); }
+.camino .botones { margin-top: auto; padding-top: 8px; }
+.camino__etiqueta { margin: 0 0 .5em; font-size: .8rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--suave); }
+.camino--listo { border-top: 5px solid var(--amarillo); }
+.camino--listo .camino__etiqueta { color: #8a5a00; }
+.portada__hospedaje { margin: 18px 0 0; font-size: .98rem; }
+.portada__hospedaje a { color: var(--tinta); text-decoration-color: var(--amarillo); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.portada__hospedaje a:hover { color: var(--azul); }
+
 @media (max-width: 880px) {
   .portada__fila, .dos, .capturas, .pasos, .publico { grid-template-columns: 1fr; }
   .menu { gap: 16px; font-size: .95rem; }
